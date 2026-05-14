@@ -1,9 +1,9 @@
-# Delimiter in # Splitter
+# Delimiter_Splitter
 
 A lightweight, purposeful desktop utility, designed to bridge the gap between “messy data” and “useful lists”. 
 
 ## The Philosophy
-Data rarely comes to us exactly the way we want it. A database export, a log file snippet or a raw CSV string, the **Delimiter Splitter** was born out of one simple need: **to uncomplicate the cluttered.**** It is based on the *KISS (Keep It Simple, Stupid)* principle, doing one thing very well, with none of the bloat of complex spreadsheet software.
+Data rarely comes to us exactly the way we want it. A database export, a log file snippet or a raw CSV string, the **Delimiter_Splitter** was born out of one simple need: **to uncomplicate the cluttered.**** It is based on the *KISS (Keep It Simple, Stupid)* principle, doing one thing very well, with none of the bloat of complex spreadsheet software.
 
 ## Features ## Features
 *   **Smarter Splitting:** Quickly split long strings by any custom delimiter (commas, pipes, or tabs or symbols).
@@ -23,7 +23,7 @@ The application is powered by a clean implementation of **Python 3.12+** and use
 1.  **Clone the repo**:**
     ```bash
     git clone <repository-url>
-    cd "Delimiter Splitter"
+    cd "Delimiter_Splitter"
     ```
 2. **(Optional) Create a virtual environment:**
     ```bash
@@ -37,7 +37,7 @@ The application is powered by a clean implementation of **Python 3.12+** and use
 ### How to use
 Run the application directly with Python:
 ```bash
-python "Delimiter Splitter.py"
+python "Delimiter_Splitter.py"
 ```
 
 1.  **Enter your Delimiter:** Type in the character that separates your data (for example, `,`, `;`, `|`).
