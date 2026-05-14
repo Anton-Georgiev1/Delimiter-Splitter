@@ -21,18 +21,7 @@ The application is powered by a clean implementation of **Python 3.12+** and use
 
 ### Installing
 1.  **Clone the repo**:**
-    ```bash
-    git clone <repository-url>
-    cd "Delimiter_Splitter"
-    ```
 2. **(Optional) Create a virtual environment:**
-    ```bash
-    python -m venv .venv
-    # On Windows:
-    .venv\Scripts\activate
-    # On macOS/Linux:
-    source .venv/bin/activate
-    ```
 
 ### How to use
 Run the application directly with Python:
